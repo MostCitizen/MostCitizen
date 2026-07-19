@@ -19,10 +19,6 @@
 
 [![Tech Stack](https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,ts,js,flutter,mongodb,git,github,visualstudio,vscode)](https://skillicons.dev)
 
-## 📈 GitHub Stats
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MostCitizen&show_icons=true&hide_border=true"/> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MostCitizen&layout=compact&hide_border=true"/>
-
 ## 📊 Activity
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=MostCitizen&theme=github-compact"/>
