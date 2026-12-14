@@ -19,10 +19,6 @@
 
 [![Tech Stack](https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,ts,js,flutter,mongodb,git,github,visualstudio,vscode)](https://skillicons.dev)
 
-## 📊 Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MostCitizen&theme=github-compact"/>
-
 ## ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
   <img src="https://leetcard.jacoblin.cool/MostCitizen?theme=dark&font=Noto%20Sans%20KR&ext=heatmap" />
 
